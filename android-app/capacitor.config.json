@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.photomosaicstudio",
+  "appName": "PhotoMosaic Studio",
+  "webDir": "www",
+  "backgroundColor": "#1B1B1F",
+  "android": {
+    "allowMixedContent": false
+  }
+}
